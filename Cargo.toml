@@ -1,0 +1,21 @@
+[package]
+name = "cranberry"
+version = "0.1.0"
+authors = ["Nareg der Levonean"]
+edition = "2021"
+description = "A versatile Rust library for Russian Cyrillic transliteration"
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/naregderlevonean/cranberry"
+repository = "https://github.com/naregderlevonean/cranberry"
+readme = "README.md"
+
+keywords = ["transliteration", "cyrillic", "russian"]
+categories = ["text-processing", "internationalization"]
+
+include = [
+    "src/**/*",
+    "tests/**/*",
+    "README.md",
+    "LICENSE",
+    "Cargo.toml"
+]
